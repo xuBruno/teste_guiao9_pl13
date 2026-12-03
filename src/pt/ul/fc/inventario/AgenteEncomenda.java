@@ -17,7 +17,7 @@ public class AgenteEncomenda {
     public static void registarLote() {
         // Atencao: Por omissão usa-se o modo lento, que só serve para depuração. Em produção é preciso passar
         // true.
-        registarLote(false);
+        registarLote(true);
     }
 
     public static void registarLote(boolean semEspera) {

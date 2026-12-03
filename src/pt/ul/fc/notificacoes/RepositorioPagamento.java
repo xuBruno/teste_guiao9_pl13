@@ -11,6 +11,7 @@ public class RepositorioPagamento {
         // Por defeito semEspera = false (modo lento), que so serve para depuracao.
         // Para correr a serio, chamar com semEspera = true...
         analisarFatura(false);
+        boolean semEspera = true;
     }
 
     public static void analisarFatura(boolean semEspera) {
